@@ -1,0 +1,3 @@
+*.bin binary
+*.tsv -text
+*.md -text
