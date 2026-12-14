@@ -1,29 +1,24 @@
-# sage-library-aozora-1
+# 大図書館の青空文庫棚
 
-VRChat ワールド「大図書館 Grand Library」の「青空文庫の棚」で読む本のデータです。
-Book data for the "Aozora Bunko shelf" in the VRChat world "Grand Library".
+VRChat ワールド「大図書館 / Grand Library」で使う縦書きの配信データです。青空文庫で公開されている作品から4,388点を収録しています。配信データの更新とワールド本体の更新には時間差があります。館内で読める範囲は[大図書館の案内](https://noattilabo.com/worlds/grand-library/#collections)をご覧ください。
 
-## どの本を置いているか / Selection
-- 青空文庫（https://www.aozora.gr.jp/）で公開されている作品のうち、日本とアメリカの両方で著作権が切れた作品だけを置いています（第 1 弾 300 作）。
-  Only works in the public domain in both Japan and the United States (300 works in batch 1), taken from Aozora Bunko.
-- 選び方と置けない本の一覧 / Rules and the list of works we do not include:
-  https://noattilabo.com/worlds/grand-library/aozora/
+## 出典と組版
 
-## 変えた所 / Changes
-- ワールドの縦書きのページに分け、ルビなどの記号を外しました。本文は変えていません。
-  Paginated for vertical reading in the world; ruby and visual markup removed. The text itself is unchanged.
-- 書体にない字は近い字に替え、表せない字は「※〔字の形の説明〕」で示しました。
-  Characters missing from the font are replaced with close forms; unrepresentable ones are shown as "※〔description〕".
-- 各作品の最後のページに、底本と、入力・校正をした方のお名前、青空文庫の表示をそのまま残しています。
-  Each work keeps Aozora Bunko's colophon (source edition, input and proofreading volunteers) on its last page.
+- 作品の出典は各作品の図書カードと巻末に記載しています。[青空文庫の作家別作品一覧拡充版](https://www.aozora.gr.jp/index_pages/person_all.html)の書誌データを選別し、館内の番号、見開き、読みなどの情報を付けて目録にしています。
+- 書誌データの提供元は青空文庫です。書誌データには[クリエイティブ・コモンズ 表示 4.0 国際](https://creativecommons.org/licenses/by/4.0/)が適用されます。[収録ファイルの取り扱い規準](https://www.aozora.gr.jp/guide/kijyunn.html)には、作品ファイルと書誌データの扱いがそれぞれ記載されています。
+- 作品を館内の縦書きに合わせて改行・改ページし、ルビや注記の記号を外しました。書体にない字は近い字や字形の説明に置き換えています。作品ごとの底本、入力や校正の記録は巻末をご覧ください。
+- 青空文庫が運営に関わっているわけではありません。[選定と取り扱い](https://noattilabo.com/worlds/grand-library/aozora/)
 
-## お断り / Note
-- 出所として青空文庫の名前を書いていますが、青空文庫がこの棚に関わっているわけではありません。
-  Aozora Bunko is credited as the source; it is not involved in this shelf.
-- AI で書き下ろした大図書館のほかの本とは、別の置き場所にしています。
-  Kept separate from the library's AI-written books.
+## ファイル
 
-## 中身 / Layout
-- `books/v1/index.bin` — 束の目録 / bundle index
-- `books/v1/b<NNNN>.bin` — 縦書きのページの束（1 束 20 作まで）/ vertical-text bundles (up to 20 works each)
-- `books/v1/catalog.tsv` — 作品の一覧（作品名・著者・ページ数・図書カードの URL）/ catalog
+- `books/v1/catalog.tsv` は作品の目録です。通番と行の位置を保つため、対象外の行には管理用の番号とページ数・文字数のゼロだけを残しています。掲載点数には空き枠を含めません。
+- `books/v1/index.bin` は本文ファイルごとの版と収録点数を示します。
+- `books/v1/bNNNN.bin` は最大20作品の縦書き本文を文字表で圧縮したファイルです。対象外の位置には本文や題名を入れていません。
+
+## English
+
+This collection holds 4,388 selections from [Aozora Bunko](https://www.aozora.gr.jp/) for the Grand Library world in VRChat. The published world and this data set update separately. The [visitor guide](https://noattilabo.com/en/worlds/grand-library/#collections) describes availability in the world.
+
+We filtered and reorganized the bibliographic data from Aozora Bunko’s [extended catalog](https://www.aozora.gr.jp/index_pages/person_all.html), available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See Aozora Bunko’s [guidelines](https://www.aozora.gr.jp/guide/kijyunn.html) for the separate terms covering the works. Aozora Bunko has no role in operating this project.
+
+For vertical reading, we adjusted line and page breaks, removed ruby and annotation markup, and substituted similar glyphs or descriptions where the typeface lacked a character. Each catalog entry links to the source record. The books retain their source and contributor credits. Catalog rows retain their original slot positions. Empty slots contain only the location numbers and zero page and character counts.
